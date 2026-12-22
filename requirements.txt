@@ -1,0 +1,9 @@
+numpy>=1.24,<3.0
+pandas>=2.0
+scipy>=1.11
+matplotlib>=3.8
+openpyxl>=3.1
+pillow>=10.0
+# Optional (only required to re-run raw third-party geospatial preprocessing):
+# netCDF4>=1.6
+# arcpy (ArcGIS Pro, for code/preprocessing/build_pa_mask.py)
